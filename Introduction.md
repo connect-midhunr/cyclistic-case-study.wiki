@@ -1,1 +1,0 @@
-This case study was carried out as a part of the Capstone Project for Google Data Analytics Professional Certification. Multiple software applications have been utilized for analysis, although one or two of them were sufficient, to incorporate all the tools learnt in certification.
