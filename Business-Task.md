@@ -1,0 +1,1 @@
+Analyse the previous 12 months of data to gain insights on the main differences in the behaviour between the two types of users to come up with a marketing campaign whose goal is to convert casual riders into annual members.
