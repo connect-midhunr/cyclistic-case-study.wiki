@@ -1,1 +1,0 @@
-In 2016, ‘Cyclistic’ launched a successful bike-share offering based in Chicago. The director of marketing believes the company’s future success depends on maximizing the number of annual memberships. As a Data Analyst, work along with your team to understand how casual riders and annual members use Cyclistic bikes differently.
